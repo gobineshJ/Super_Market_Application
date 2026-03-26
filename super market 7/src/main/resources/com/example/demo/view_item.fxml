@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="borderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="666.0" prefWidth="1300.0" style="-fx-border-color: black;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.ViewItemController">
+    <left>
+        <VBox prefHeight="626.0" prefWidth="193.0" spacing="30.0" style="-fx-background-color: #0B6623;" BorderPane.alignment="TOP_LEFT">
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+            </padding>
+            <children>
+                <Label prefHeight="20.0" prefWidth="166.0" text="Jhon's Super Market" textFill="WHITE">
+                    <font>
+                        <Font name="Copperplate Gothic Bold" size="13.0" />
+                    </font>
+                </Label>
+                <Button mnemonicParsing="false" onAction="#switchTohome" prefHeight="26.0" prefWidth="150.0" text="Home">
+                    <opaqueInsets>
+                        <Insets bottom="30.0" />
+                    </opaqueInsets>
+                    <font>
+                        <Font name="Century Gothic" size="12.0" />
+                    </font></Button>
+                <Button mnemonicParsing="false" onAction="#switchToadd_item" prefHeight="26.0" prefWidth="150.0" text="Add Items">
+                    <opaqueInsets>
+                        <Insets bottom="30.0" />
+                    </opaqueInsets>
+                    <font>
+                        <Font name="Century Gothic" size="12.0" />
+                    </font>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#switchToview_item" prefHeight="26.0" prefWidth="150.0" text="View Items">
+                    <opaqueInsets>
+                        <Insets bottom="30.0" />
+                    </opaqueInsets>
+                    <font>
+                        <Font name="Century Gothic" size="12.0" />
+                    </font>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#switchTodelete_item" prefHeight="26.0" prefWidth="150.0" text="Delete Items">
+                    <opaqueInsets>
+                        <Insets bottom="30.0" />
+                    </opaqueInsets>
+                    <font>
+                        <Font name="Century Gothic" size="12.0" />
+                    </font>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#switchToupdate_item" prefHeight="26.0" prefWidth="148.0" text="Update Items">
+                    <opaqueInsets>
+                        <Insets bottom="30.0" />
+                    </opaqueInsets>
+                    <font>
+                        <Font name="Century Gothic" size="12.0" />
+                    </font>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#switchToselect_dealers" prefHeight="26.0" prefWidth="150.0" text="Select Dealers">
+                    <opaqueInsets>
+                        <Insets bottom="30.0" />
+                    </opaqueInsets>
+                    <font>
+                        <Font name="Century Gothic" size="12.0" />
+                    </font>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#handleExit" prefHeight="26.0" prefWidth="150.0" text="Exit">
+                    <opaqueInsets>
+                        <Insets bottom="30.0" />
+                    </opaqueInsets>
+                    <font>
+                        <Font name="Century Gothic" size="12.0" />
+                    </font>
+                </Button>
+            </children>
+            <opaqueInsets>
+                <Insets />
+            </opaqueInsets>
+        </VBox>
+    </left>
+   <center>
+      <VBox prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+         <children>
+            <HBox alignment="CENTER" prefHeight="66.0" prefWidth="1105.0">
+               <children>
+                  <Label text="View Items">
+                     <font>
+                        <Font name="Copperplate Gothic Bold" size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox prefHeight="52.0" prefWidth="1105.0">
+               <children>
+                  <Label text=" Total Item Count ">
+                     <HBox.margin>
+                        <Insets left="50.0" top="20.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font name="Century Gothic" size="12.0" />
+                     </font></Label>
+                  <TextField fx:id="totalItemCountField">
+                     <HBox.margin>
+                        <Insets left="40.0" top="15.0" />
+                     </HBox.margin></TextField>
+               </children>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin>
+            </HBox>
+            <HBox prefHeight="52.0" prefWidth="1105.0">
+               <children>
+                  <Label prefHeight="18.0" prefWidth="130.0" text="Total Amount           Rs.">
+                     <HBox.margin>
+                        <Insets left="53.0" top="20.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font name="Century Gothic" size="12.0" />
+                     </font></Label>
+                  <TextField fx:id="totalAmountField">
+                     <HBox.margin>
+                        <Insets left="10.0" top="15.0" />
+                     </HBox.margin></TextField>
+               </children>
+            </HBox>
+            <TableView fx:id="tableView" fixedCellSize="110.0" prefHeight="551.0" prefWidth="1105.0">
+               <columns>
+                  <TableColumn fx:id="itemCodeColumn" prefWidth="119.20002591609955" text="Item Code" />
+                  <TableColumn fx:id="nameColumn" prefWidth="210.39997100830078" text="Item Name" />
+                  <TableColumn fx:id="brandColumn" prefWidth="99.199951171875" text="Item Brand" />
+                  <TableColumn fx:id="priceColumn" prefWidth="101.59988403320312" text="Price (Rs.)" />
+                  <TableColumn fx:id="quantityColumn" prefWidth="91.2000732421875" text="Quantity" />
+                  <TableColumn fx:id="categoryColumn" prefWidth="148.0" text="Category" />
+                  <TableColumn fx:id="purchasedDateColumn" prefWidth="113.60003662109375" text="Purchased Date" />
+                  <TableColumn fx:id="imagePathColumn" prefWidth="213.5999755859375" text="Item Image" />
+               </columns>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin>
+            </TableView>
+         </children>
+      </VBox>
+   </center>
+</BorderPane>

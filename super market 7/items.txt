@@ -1,0 +1,20 @@
+001,WatterBottle,Aquafina,120.0,90,Beverages,2025-07-01,C:\Users\USER\OneDrive\Desktop\java cw\watter bottle.jpeg,70
+002,Sprite,CocaCola,150.00,70,Beverages,2025-07-01,C:\Users\USER\OneDrive\Desktop\java cw\sprite.jpeg,60
+003,Fanta,CocaCola,150.00,60,Beverages,2025-07-01,C:\Users\USER\OneDrive\Desktop\java cw\fanta.jpeg,50
+004,Milk,Anchor,450.00,100,Dairy,2025-07-02,C:\Users\USER\OneDrive\Desktop\java cw\Anchor.jpeg,50
+005,Cheese,Highland,650.00,40,Dairy,2025-07-02,C:\Users\USER\OneDrive\Desktop\java cw\cheese.jpeg,50
+006,Butter,Highland,550.00,45,Dairy,2025-07-02,C:\Users\USER\OneDrive\Desktop\java cw\butter.jpg,50
+007,Rice,Nipuna,180.00,200,Pantry Items,2025-07-03,C:\Users\USER\OneDrive\Desktop\java cw\rice.jpg,50
+008,Sugar,Lanka Sugar,200.00,180,Pantry Items,2025-07-03,C:\Users\USER\OneDrive\Desktop\java cw\sugar.jpg,50
+009,Olive Oil,Marina,900.00,30,Pantry Items,2025-07-03,C:\Users\USER\OneDrive\Desktop\java cw\olive oil.jpg,50
+010,CreamCracker,Maliban,130.00,150,Snacks,2025-07-04,C:\Users\USER\OneDrive\Desktop\java cw\cream cracker.jpg,50
+011,TipiTip,Ussawatta,100.00,120,Snacks,2025-07-04,C:\Users\USER\OneDrive\Desktop\java cw\tip tip.jpg,50
+012,Lays,Lays,150.00,110,Snacks,2025-07-04,C:\Users\USER\OneDrive\Desktop\java cw\lays.jpg,50
+013,Batteries,Duracell,1250.00,60,Electronics,2025-07-05,C:\Users\USER\OneDrive\Desktop\java cw\battery.jpg,50
+014,LEDbulb,Orange,500.00,80,Electronics,2025-07-05,C:\Users\USER\OneDrive\Desktop\java cw\bulb.jpg,50
+015,Charger,Samsung,1200.00,40,Electronics,2025-07-05,C:\Users\USER\OneDrive\Desktop\java cw\charger.jpg,50
+016,Pen,Atlas,40.00,300,Stationery,2025-07-06,C:\Users\USER\OneDrive\Desktop\java cw\pen.jpg,50
+017,Pencil,Nataraj,20.00,350,Stationery,2025-07-06,C:\Users\USER\OneDrive\Desktop\java cw\pencil.jpg,50
+018,Ruler,Atlas,30.00,280,Stationery,2025-07-06,C:\Users\USER\OneDrive\Desktop\java cw\ruler.jpg,50
+
+
